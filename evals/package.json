@@ -5,5 +5,5 @@
   "type": "module",
   "scripts": { "eval": "tsx run.mts" },
   "dependencies": { "@warqa/lesson": "workspace:*", "@warqa/pipeline": "workspace:*" },
-  "devDependencies": { "tsx": "^4.23.15" }
+  "devDependencies": { "tsx": "^4.23.16" }
 }
